@@ -1,3 +1,5 @@
+> Fork of [alexarthurs/herdr-sidebar](https://github.com/alexarthurs/herdr-sidebar), made by Alex Arthurs ([alexarthurs](https://github.com/alexarthurs)). This copy is maintained by Bradley Mankoff.
+
 <div align="center">
 
 # Herdr Sidebar
